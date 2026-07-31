@@ -1,3 +1,13 @@
+function checkPassword() {
+    var password = document.getElementById("passwordInput").value;
+
+    if (password === "1/8/2003") {
+        document.getElementById("passwordScreen").style.display = "none";
+        document.getElementById("mainContent").style.display = "block";
+    } else {
+        document.getElementById("error").innerHTML = "Wrong password!";
+    }
+}
 document.getElementById("btn").addEventListener("click", function () {
     let count = 3;
     let countdown = document.getElementById("countdown");
