@@ -7,6 +7,19 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div id="passwordScreen">
+    <h2>🔒 Birthday Surprise</h2>
+    <p>Enter the secret password</p>
+
+    <input type="password" id="passwordInput" placeholder="Enter password">
+    <br><br>
+
+    <button onclick="checkPassword()">Open Surprise ❤️</button>
+
+    <p id="error" style="color:red;"></p>
+</div>
+
+<div id="mainContent" style="display:none;">
     <div class="hearts">
     <span>❤️</span>
     <span>💖</span>
